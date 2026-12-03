@@ -1,0 +1,23 @@
+QUIT-A v2.0 — PWA autónoma sin cuentas ni Supabase
+
+Publicación: sube todos los archivos de este ZIP a la carpeta /QUITAPP/ de GitHub Pages, sustituyendo los anteriores. Mantener el ID del manifest, el dominio y el scope.
+
+NOVEDADES
+- Base de datos local IndexedDB (QUIT-A-LOCAL), autoarranque y autoguardado.
+- Petición de almacenamiento persistente, según compatibilidad del navegador.
+- Sin scripts ni servicios externos, ni Supabase, ni login.
+- Backup completo QUIT-A_BACKUP.json, con versión y validación antes de recuperar.
+- Recordatorio opcional de 30 días accesible en Ajustes.
+- Exportación PNG y función REINICIAR APP conservadas.
+- Las nuevas instalaciones comienzan desde cero. NO se migran datos de v1.x, conforme a lo solicitado.
+
+IMPORTANTE: el almacenamiento persistente NO protege de desinstalaciones o borrados manuales. Las copias deben guardarse fuera del dispositivo. QUIT-A no sincroniza móvil/PC.
+
+PRUEBAS PROPUESTAS
+1. Instala/abre en HTTPS y prueba semana de observación.
+2. Registra un cigarrillo, cierra, vuelve a abrir y verifica permanencia.
+3. Exporta backup, reinicia, importa y verifica restauración.
+4. Activa modo avión, abre PWA y registra un cigarrillo.
+5. Actualiza la PWA y verifica que se conservan los datos.
+
+DATOS: IndexedDB es independiente de Cache Storage del Service Worker.

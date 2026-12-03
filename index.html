@@ -1,20 +1,18 @@
 <!doctype html>
 <html lang="es"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#b7d394"><meta name="description" content="QUIT-A: tu compañero LCD para reducir y dejar de fumar, con modo offline y cuentas opcionales.">
+<meta name="theme-color" content="#b7d394"><meta name="description" content="QUIT-A: tu compañero LCD para reducir y dejar de fumar, sin cuentas y sin conexión.">
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="QUIT-A">
 <link rel="manifest" href="./manifest.webmanifest"><link rel="apple-touch-icon" href="./assets/icon-180.png"><link rel="icon" type="image/png" href="./assets/icon-192.png">
 <title>QUIT-A · Tu compañero</title>
-<link rel="stylesheet" href="./styles.css?v=1.9">
+<link rel="stylesheet" href="./styles.css?v=2.0">
 </head><body>
 <div id="app">
-<header class="topbar"><button class="logo" data-go="home" aria-label="Ir a inicio"><img src="./assets/logo-header.png" alt="QUIT-A" width="166" height="42"></button><div class="topright"><span id="dateLabel">-- ---</span><button id="advanceBtn" class="advance-test" data-action="advance-demo" hidden title="Carga 7 días de datos ficticios y abre el test">AVANZAR</button><button id="accountBtn" class="iconbtn" aria-label="Mi cuenta" title="Mi cuenta">♙</button><button id="soundBtn" class="iconbtn" aria-label="Sonido activado o desactivado">♪</button></div></header>
+<header class="topbar"><button class="logo" data-go="home" aria-label="Ir a inicio"><img src="./assets/logo-header.png" alt="QUIT-A" width="166" height="42"></button><div class="topright"><span id="dateLabel">-- ---</span><button id="advanceBtn" class="advance-test" data-action="advance-demo" hidden title="Carga 7 días de datos ficticios y abre el test">AVANZAR</button><button id="soundBtn" class="iconbtn" aria-label="Sonido activado o desactivado">♪</button></div></header>
 <main id="main" tabindex="-1"></main>
 <nav class="bottom-nav" aria-label="Navegación principal"><button data-go="home" class="nav-btn active"><span class="nav-glyph">⌂</span><span>HOME</span></button><button data-go="plan" class="nav-btn"><span class="nav-glyph">▦</span><span>PLAN</span></button><button data-go="progress" class="nav-btn"><span class="nav-glyph">▥</span><span>PROGRESO</span></button><button data-go="settings" class="nav-btn"><span class="nav-glyph">⚙</span><span>AJUSTES</span></button></nav>
 <div id="toast" class="toast" role="status" aria-live="polite"></div>
-<div id="modalRoot"></div>
+<div id="modalRoot"></div><input class="fileinput" id="importFile" type="file" accept="application/json,.json" hidden>
 </div>
-<script src="./supabase-config.js?v=1.9" defer></script>
-<script src="./app.js?v=1.9" defer></script>
-<script src="./cloud.js?v=1.9" defer></script>
+<script src="./app.js?v=2.0" defer></script>
 </body></html>
